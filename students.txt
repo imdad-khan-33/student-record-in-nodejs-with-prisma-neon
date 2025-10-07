@@ -1,0 +1,12 @@
+[
+  {
+    "name": "imdad khan",
+    "age": 24,
+    "rollno": "123454"
+  },
+  {
+    "name": "shahid khan",
+    "age": 24,
+    "rollno": "123"
+  }
+]
